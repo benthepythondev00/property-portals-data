@@ -1,0 +1,29 @@
+{
+  "name": "property-portals-data",
+  "displayName": "Property Portals Data",
+  "version": "1.0.0",
+  "description": "15 read-only property portal tools for AI agents: SeLoger, Hemnet, Zoopla, Daft, Fotocasa, Idealista, Redfin, Rightmove, Trulia, Pararius, PropertyGuru and Kleinanzeigen, plus a stateless Idealista price snapshot and a rent-cut verifier. Hosted remote MCP server on MCPize, Free 50 calls/mo, Pro $9/425 calls, Business $29/1,371 calls.",
+  "homepage": "https://mcpize.com/mcp/property-portals-data",
+  "repository": "https://github.com/benthepythondev00/property-portals-data",
+  "author": {
+    "name": "benthepythondev",
+    "url": "https://github.com/benthepythondev00"
+  },
+  "keywords": [
+    "real estate",
+    "property listings",
+    "idealista",
+    "zoopla",
+    "rightmove",
+    "redfin",
+    "trulia",
+    "seloger",
+    "hemnet",
+    "daft",
+    "fotocasa",
+    "pararius",
+    "propertyguru",
+    "kleinanzeigen",
+    "remote mcp"
+  ]
+}
