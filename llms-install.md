@@ -70,6 +70,8 @@ You should see 15 tools, all read-only.
 
 ## 4. Call the tools
 
+The 15 read-only tools: `search_seloger_listings`, `search_hemnet_listings`, `search_zoopla_listings`, `search_daft_listings`, `search_fotocasa_listings`, `search_idealista_listings`, `search_redfin_listings`, `search_rightmove_listings`, `search_trulia_listings`, `search_rightmove_api_listings`, `snapshot_idealista_prices`, `verify_rent_cuts`, `search_pararius_rentals`, `search_propertyguru_listings`, `search_kleinanzeigen_api_listings`.
+
 Example arguments:
 
 - `search_idealista_listings` `{"locations":["madrid"],"operation":"sale","max_price":600000,"limit":5}` returns Idealista sale rows in Madrid with price, area, price per sqm, agency and URL.
